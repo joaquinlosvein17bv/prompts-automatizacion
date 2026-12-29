@@ -4,7 +4,7 @@
 
 Plantillas estandarizadas para **identificar tareas repetitivas** y **generar automatizaciones en Excel**, con pruebas y documentación de uso.
 
-Cada plantilla es un prompt **fijo**: cualquier persona del equipo llena los datos entre `[corchetes]`, lo pega en su asistente de IA (ChatGPT, Claude, Copilot, Gemini…) y **siempre recibe la respuesta con el mismo formato**. Cada plantilla trae un ejemplo resuelto con su Excel listo para usar.
+Cada plantilla es un prompt **fijo**: cualquier persona del equipo llena los datos entre `[corchetes]`, lo pega en su asistente de IA (Claude, ChatGPT, Copilot, Gemini…) y **siempre recibe la respuesta con el mismo formato**. Cada plantilla trae un ejemplo resuelto con su Excel listo para usar.
 
 ## Plantillas
 
