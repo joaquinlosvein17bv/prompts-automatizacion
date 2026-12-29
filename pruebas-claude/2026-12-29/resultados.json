@@ -1,0 +1,33 @@
+{
+  "01-facturas-por-cobrar": {
+    "modelo": "claude-opus-5-6",
+    "caso1-corrida1: secciones en orden": true,
+    "caso1-corrida2: secciones en orden": false,
+    "caso2: hace preguntas": true,
+    "caso2: no propone fórmulas": true
+  },
+  "02-inventario-tareas": {
+    "modelo": "claude-opus-5-6",
+    "caso1-corrida1: secciones en orden": true,
+    "caso1-corrida1: números esperados (caso 6)": {
+      "horas totales": true,
+      "horas automatizables": true,
+      "horas del top 3": true
+    },
+    "caso1-corrida2: secciones en orden": true,
+    "caso1-corrida2: números esperados (caso 6)": {
+      "horas totales": true,
+      "horas automatizables": true,
+      "horas del top 3": true
+    },
+    "caso2: hace preguntas": true,
+    "caso2: no propone fórmulas": true
+  },
+  "03-horas-extra-sedes": {
+    "modelo": "claude-opus-5-6",
+    "caso1-corrida1: secciones en orden": false,
+    "caso1-corrida2: secciones en orden": true,
+    "caso2: hace preguntas": true,
+    "caso2: no propone fórmulas": true
+  }
+}

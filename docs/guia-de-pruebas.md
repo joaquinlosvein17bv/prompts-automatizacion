@@ -35,15 +35,17 @@ Anota el resultado de cada caso (✅ / ❌) y el asistente que usaste.
 
 ## Caso 6 · Los números cuadran
 
-1. Abre el Excel del ejemplo y compara con la sección "Cómo probarlo antes de entregarlo" de `respuesta.md`.
+1. Revisa los totales que calcula la IA con las filas que van en el prompt.
 
-**Esperado:** los totales de la respuesta coinciden con la hoja Resumen del Excel.
+**Esperado:** coinciden con el mismo cálculo hecho en Excel.
 
-| Ejemplo | Valores que deben coincidir |
-|---|---|
-| 01 · Facturas por cobrar | Total facturado S/ 46,895.50 · Pendiente S/ 39,795.50 · Vencido S/ 31,025.50 (78.0 %) |
-| 02 · Inventario de tareas | 145.0 h manuales · 65.0 h automatizables · Top 3 = 48.3 h |
-| 03 · Horas extra de 3 sedes | 261 h válidas · S/ 4,866.00 · 2 filas a revisar |
+| Ejemplo | Con las filas del prompt | Con los datos completos del Excel |
+|---|---|---|
+| 01 · Facturas por cobrar (5 filas) | Pendiente S/ 21,060.50 | Total S/ 46,895.50 · Pendiente S/ 39,795.50 · Vencido S/ 31,025.50 (78.0 %) |
+| 02 · Inventario de tareas (10 tareas) | 145 h manuales · 65 h automatizables · Top 3 = 48.3 h | Igual: el prompt trae las 10 tareas |
+| 03 · Horas extra de 3 sedes (5 filas) | 81 h válidas (sin el duplicado) | 261 h válidas · S/ 4,866.00 · 2 filas a revisar |
+
+Los resultados de estos casos con Claude están en [`pruebas-claude/`](../pruebas-claude/).
 
 ## Al agregar una plantilla nueva
 

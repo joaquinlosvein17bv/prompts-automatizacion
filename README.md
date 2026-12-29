@@ -46,7 +46,7 @@ Las pruebas automáticas corren en cada cambio (GitHub Actions) y verifican dos 
 - **Las plantillas** (`tests/test_plantillas.py`): cada plantilla tiene las secciones fijas en orden y sus `[corchetes]` solo en el CONTEXTO; cada ejemplo conserva todas las líneas fijas de su plantilla y no deja campos sin llenar; cada respuesta esperada tiene exactamente las secciones del FORMATO DE SALIDA.
 - **Los Excel** (`tests/test_excels.py`): hojas y gráficos presentes, ninguna fórmula con error, y cada resultado que calculó Excel coincide con el mismo cálculo hecho en Python a partir de los datos de ejemplo.
 
-Además, [`docs/guia-de-pruebas.md`](docs/guia-de-pruebas.md) explica cómo probar una plantilla con un asistente de IA antes de compartirla con el equipo.
+Además, [`docs/guia-de-pruebas.md`](docs/guia-de-pruebas.md) explica cómo probar una plantilla con un asistente de IA antes de compartirla, y [`pruebas-claude/`](pruebas-claude/) tiene **la prueba real con Claude**: los 6 casos de la guía marcados ✅/❌, las 9 respuestas completas sin editar y las mejoras que salieron de ahí.
 
 ```bash
 python -m venv .venv
@@ -70,8 +70,9 @@ pytest
 ```text
 plantillas/            prompts fijos listos para copiar
 ejemplos/<n>/          prompt.md (lleno) · respuesta.md (esperada) · solución .xlsx
-herramientas/          datos de ejemplo y generador de los Excel
+herramientas/          datos de ejemplo, generador de los Excel y prueba con Claude
 tests/                 pruebas automáticas
+pruebas-claude/        resultados de la prueba real con Claude
 docs/                  guía de pruebas y vistas previas
 ```
 
