@@ -1,0 +1,6 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = [
+    # Excel saves data bars with an extension openpyxl cannot read; harmless for the tests.
+    "ignore:Conditional Formatting extension is not supported:UserWarning",
+]
